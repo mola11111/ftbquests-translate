@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Temporary translation working files
+_ftb_translate_tmp/
+_mc_translate_tmp/
+keys_map.json
+to_translate.txt
+translated.txt
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

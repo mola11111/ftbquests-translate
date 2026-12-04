@@ -1,0 +1,11 @@
+{
+  "name": "ftbquests-translate",
+  "displayName": "MC Modpack & FTB Quests Translator",
+  "version": "2.0.0",
+  "description": "Universal Minecraft modpack localization toolkit: start from any modpack root (or multiple modpacks at once) to scan, filter 100s of mods, translate FTB Quests, loose lang files, or deep-scanned mod JARs in parallel, and build validated Korean resource packs.",
+  "suggestedPrompts": [
+    "이 모드팩 최상위 폴더를 스캔해서 번역 범위를 고르고 한국어화해 줘",
+    "이 모드팩의 모드 JAR까지 심층 분석해서 한국어 리소스팩과 퀘스트 번역을 만들어 줘",
+    "여러 모드팩 폴더를 동시에 병렬 오케스트레이션으로 한국어 번역해 줘"
+  ]
+}
